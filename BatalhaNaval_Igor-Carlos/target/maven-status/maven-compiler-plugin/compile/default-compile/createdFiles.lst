@@ -1,0 +1,13 @@
+com\auza\service\JogoRMIImpl$ShipSpec.class
+com\auza\dao\PartidaDAO.class
+com\auza\service\ServerMain.class
+com\auza\model\Board.class
+com\auza\service\JogoRMIImpl.class
+com\auza\view\TelaJogo$2.class
+com\auza\service\JogoRMI.class
+com\auza\model\Coordinate.class
+com\auza\model\persistence\Partida.class
+com\auza\model\Ship.class
+com\auza\service\JogoRMIImpl$GameSession.class
+com\auza\view\TelaJogo$1.class
+com\auza\view\TelaJogo.class
